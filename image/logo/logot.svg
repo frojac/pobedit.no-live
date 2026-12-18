@@ -7,6 +7,9 @@
    viewBox="0 0 829.52209 701.14783"
    sodipodi:docname="pobedit-logo-renset.svg"
    inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   inkscape:export-filename="pobedit-logo-renset.png"
+   inkscape:export-xdpi="28.932322"
+   inkscape:export-ydpi="28.932322"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -466,14 +469,14 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="0.88024827"
-     inkscape:cx="409.54355"
+     inkscape:cx="408.97553"
      inkscape:cy="317.52405"
      inkscape:window-width="1876"
      inkscape:window-height="1052"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g1">
+     inkscape:current-layer="group-MC1">
     <inkscape:page
        x="0"
        y="0"
@@ -648,85 +651,85 @@
          id="path52"
          d="M 0,0 H 4.908 V -10.869 L 19.534,0 h 6.347 L 14.279,-8.288 26.376,-20.074 h -5.701 l -9.619,9.492 -6.148,-4.416 v -5.076 H 0 Z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,204.49467,503.0892)"
+         transform="matrix(1.3333333,0,0,-1.3333333,203.91198,503.0892)"
          clip-path="url(#clipPath53)" />
       <path
          id="path54"
          d="m 183.219,359.691 h 4.859 v -20.074 h -4.859 z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,0,982.67733)"
+         transform="matrix(1.3333333,0,0,-1.3333333,3.4626217,982.67733)"
          clip-path="url(#clipPath55)" />
       <path
          id="path56"
          d="m 0,0 c 1.785,0 3.421,0.889 3.421,2.007 v 2.725 c 0,1.118 -1.537,2.007 -3.471,2.007 H -9.767 V 0 Z M -14.626,9.549 H 0 c 4.611,0 8.329,-2.151 8.329,-4.817 V 1.606 c 0,-2.438 -4.164,-4.416 -8.379,-4.416 h -9.717 v -7.715 h -4.859 z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,279.5272,515.82187)"
+         transform="matrix(1.3333333,0,0,-1.3333333,282.40926,515.82187)"
          clip-path="url(#clipPath57)" />
       <path
          id="path58"
          d="m 0,0 h 4.859 v -1.72 c 0,-1.119 1.587,-2.008 3.471,-2.008 h 6.296 c 1.884,0 3.471,0.889 3.471,2.008 v 1.29 c 0,0.946 -1.19,1.72 -2.727,1.95 L 6.197,2.897 C 2.628,3.442 0,5.334 0,7.571 v 1.147 c 0,2.667 3.719,4.818 8.33,4.818 h 6.296 c 4.611,0 8.329,-2.151 8.329,-4.818 v -1.29 h -4.858 v 1.29 c 0,1.09 -1.587,2.007 -3.471,2.007 H 8.33 C 6.446,10.725 4.859,9.808 4.859,8.718 V 7.571 c 0,-0.918 1.14,-1.721 2.628,-1.95 l 9.271,-1.405 c 2.875,-0.43 6.197,-2.151 6.197,-4.646 v -1.29 c 0,-2.668 -3.718,-4.818 -8.329,-4.818 H 8.33 C 3.719,-6.538 0,-4.388 0,-1.72 Z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,298.5672,521.13707)"
+         transform="matrix(1.3333333,0,0,-1.3333333,302.18923,521.13707)"
          clip-path="url(#clipPath59)" />
       <path
          id="path60"
          d="M 0,0 H 22.261 V -2.81 H 4.859 v -5.621 h 14.576 v -2.811 H 4.859 v -6.022 h 17.402 v -2.81 H 0 Z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,354.16493,503.0892)"
+         transform="matrix(1.3333333,0,0,-1.3333333,341.47053,503.0892)"
          clip-path="url(#clipPath61)" />
       <path
          id="path62"
          d="m 0,0 h 4.859 v -17.264 h 15.965 v -2.81 H 0 Z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,393.1028,503.0892)"
+         transform="matrix(1.3333333,0,0,-1.3333333,379.82651,503.0892)"
          clip-path="url(#clipPath63)" />
       <path
          id="path64"
          d="M 0,0 H 22.261 V -2.81 H 4.859 v -5.621 h 14.576 v -2.811 H 4.859 v -6.022 h 17.402 v -2.81 H 0 Z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,427.4792,503.0892)"
+         transform="matrix(1.3333333,0,0,-1.3333333,416.26648,503.0892)"
          clip-path="url(#clipPath65)" />
       <path
          id="path66"
          d="M 0,0 H 4.909 V -10.869 L 19.535,0 h 6.346 L 14.279,-8.288 26.376,-20.074 h -5.701 l -9.619,9.492 -6.147,-4.416 v -5.076 H 0 Z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,466.41747,503.0892)"
+         transform="matrix(1.3333333,0,0,-1.3333333,454.62245,503.0892)"
          clip-path="url(#clipPath67)" />
       <path
          id="path68"
          d="M 0,0 H -9.718 V 2.81 H 14.576 V 0 H 4.858 V -17.264 H 0 Z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,516.52733,506.83653)"
+         transform="matrix(1.3333333,0,0,-1.3333333,511.42243,506.83653)"
          clip-path="url(#clipPath69)" />
       <path
          id="path70"
          d="M 0,0 C 1.934,0 3.52,0.889 3.52,2.007 V 3.986 C 3.52,5.104 1.934,5.993 0,5.993 H -9.717 V 0 Z M -14.576,8.804 H 0 c 4.611,0 8.379,-2.151 8.379,-4.818 V 2.007 c 0,-2.466 -3.173,-4.502 -7.288,-4.789 L 8.875,-11.27 H 3.372 l -7.735,8.46 h -5.354 v -8.46 h -4.859 z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,562.00973,514.82773)"
+         transform="matrix(1.3333333,0,0,-1.3333333,558.9664,514.82773)"
          clip-path="url(#clipPath71)" />
       <path
          id="path72"
          d="m 0,0 c 1.884,0 3.471,0.889 3.471,2.007 v 10.41 c 0,1.119 -1.587,2.036 -3.471,2.036 h -6.297 c -1.933,0 -3.52,-0.917 -3.52,-2.036 V 2.007 C -9.817,0.889 -8.23,0 -6.297,0 Z m -14.676,12.446 c 0,2.667 3.768,4.818 8.379,4.818 H 0 c 4.611,0 8.33,-2.151 8.33,-4.818 V 2.007 C 8.33,-0.66 4.611,-2.81 0,-2.81 h -6.297 c -4.611,0 -8.379,2.15 -8.379,4.817 z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,601.34467,526.10747)"
+         transform="matrix(1.3333333,0,0,-1.3333333,599.04237,526.10747)"
          clip-path="url(#clipPath73)" />
       <path
          id="path74"
          d="M 0,0 H 4.859 L 20.823,-14.367 V 0 h 4.859 V -20.074 H 21.419 L 4.859,-5.191 V -20.074 H 0 Z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,621.70627,503.0892)"
+         transform="matrix(1.3333333,0,0,-1.3333333,618.82368,503.0892)"
          clip-path="url(#clipPath75)" />
       <path
          id="path76"
          d="m 498.904,359.691 h 4.859 v -20.074 h -4.859 z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,0,982.67733)"
+         transform="matrix(1.3333333,0,0,-1.3333333,-3.4643329,982.67733)"
          clip-path="url(#clipPath77)" />
       <path
          id="path78"
          d="M 0,0 H 4.909 V -10.869 L 19.535,0 h 6.346 L 14.279,-8.288 26.376,-20.074 h -5.701 l -9.619,9.492 -6.147,-4.416 v -5.076 H 0 Z"
          style="fill:#1d3f8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
-         transform="matrix(1.3333333,0,0,-1.3333333,680.9392,503.0892)"
+         transform="matrix(1.3333333,0,0,-1.3333333,676.89429,503.0892)"
          clip-path="url(#clipPath79)" />
       <path
          id="path80"
